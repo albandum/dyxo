@@ -1,414 +1,113 @@
-	<!DOCTYPE html>
-	<html lang="zxx" class="no-js">
-	<head>
-		<!-- Mobile Specific Meta -->
-		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-		<!-- Favicon-->
-		<link rel="shortcut icon" href="img/fav.png">
-		<!-- Author Meta -->
-		<meta name="author" content="colorlib">
-		<!-- Meta Description -->
-		<meta name="description" content="">
-		<!-- Meta Keyword -->
-		<meta name="keywords" content="">
-		<!-- meta character set -->
-		<meta charset="UTF-8">
-		<!-- Site Title -->
-		<title>CTO Services &amp; products - Dyxo</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alban Dumouilla</title>
+<meta name="description" content="Alban Dumouilla is a developer and founder in Paris. He makes the Castle Havoc games.">
+<link rel="canonical" href="https://dyxo.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dyxo.io/">
+<meta property="og:title" content="Alban Dumouilla">
+<meta property="og:description" content="Developer and founder in Paris. Maker of the Castle Havoc games.">
+<meta property="og:image" content="https://dyxo.io/home/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/home/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/home/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Hanken;src:url(/home/hanken-grotesk.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111315);--ink:light-dark(#111315,#f4f4f2);--soft:light-dark(#5c6166,#a3a8ad);--pill:light-dark(#f0f1f2,#23272a);--gap:clamp(20px,2.6vw,44px)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Hanken,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #2f7de1;outline-offset:3px}
+h1,h2,p{margin:0}
 
-		<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,400,300,500,600,700" rel="stylesheet"> 
-			<!--
-			CSS
-			============================================= -->
-			<link rel="stylesheet" href="css/linearicons.css">
-			<link rel="stylesheet" href="css/font-awesome.min.css">
-			<link rel="stylesheet" href="css/bootstrap.css">
-			<link rel="stylesheet" href="css/magnific-popup.css">
-			<link rel="stylesheet" href="css/jquery-ui.css">				
-			<link rel="stylesheet" href="css/nice-select.css">							
-			<link rel="stylesheet" href="css/animate.min.css">
-			<link rel="stylesheet" href="css/owl.carousel.css">				
-			<link rel="stylesheet" href="css/main.css">
-		</head>
-		<body>	
-		  <header id="header">
-		    <div class="container main-menu">
-		    	<div class="row align-items-center justify-content-between d-flex">
-			      <div id="logo">
-			        <a href="index.html"><img src="img/logo-sm.png" alt="" title="" /></a>
-			      </div>
-			      <nav id="nav-menu-container">
-			        <ul class="nav-menu">
-			          <li><a href="index.html">Home</a></li>
-			          <li><a href="index.html#whatwedo">What we do</a></li>
-			          <li><a href="alban.html">CTO as a service</a></li>
-			          <li><a href="https://cto.pizza" target="_blank">CTO Interviews</a></li>
-			          <li><a href="https://youtube.com/3minutespourcomprendre">Youtube</a></li>
-	<!-- 		          <li class="menu-has-children"><a href="">Blog</a>
-			            <ul>
-			              <li><a href="blog-home.html">Blog Home</a></li>
-			              <li><a href="blog-single.html">Blog Single</a></li>
-			            </ul>
-			          </li>	
-			          <li class="menu-has-children"><a href="">Pages</a>
-			            <ul>
-		            	  <li><a href="elements.html">Elements</a></li>
-				          <li class="menu-has-children"><a href="">Level 2 </a>
-				            <ul>
-				              <li><a href="#">Item One</a></li>
-				              <li><a href="#">Item Two</a></li>
-				            </ul>
-				          </li>					                		
-			            </ul>
-			          </li>				 -->	          					          		          
-			          <li><a href="javascript:;" onclick="alert('Send and email to alban @AT@ dyxo.io')">Contact</a></li>
-			        </ul>
-			      </nav><!-- #nav-menu-container -->		    		
-		    	</div>
-		    </div>
-		  </header><!-- #header -->
+header{display:grid;grid-template-columns:1fr 1fr;padding:clamp(28px,4.4vh,56px) var(--gap) clamp(32px,5vh,64px);align-items:start}
+h1{font-size:clamp(46px,6vw,100px);font-weight:600;line-height:.96;letter-spacing:-.04em;margin-left:-.05em}
+.bio{font-size:clamp(18px,1.45vw,23px);line-height:1.45;max-width:35em;text-wrap:pretty}
+.bio p+p{margin-top:.75em;color:var(--soft)}
 
-			<!-- start banner Area -->
-			<section class="banner-area" style="background:url('img/bg-home.jpg') no-repeat center center fixed;background-size:cover">
-				<div class="container">
-					<div class="row fullscreen align-items-center justify-content-between">
-						<div class="col-lg-12 col-md-12 banner-left text-center" style="color:white">
-							<img src="img/logo-white.png" style="max-width:60%">
-							<h1>CTO services - Products - Communities</h1>
-							<a href="#whatwedo" class="primary-btn text-uppercase">See what we do</a>
-						</div>
-					</div>
-				</div>					
-			</section>
-			<!-- End banner Area -->
+/* The four pictures form one panorama; the panel under the pointer opens and the others make room. */
+main{display:flex;margin-inline:var(--gap);--r:clamp(20px,2vw,32px);--ease:cubic-bezier(.22,.8,.24,1)}
+article{flex:1 1 0;transition:flex-grow .9s var(--ease)}
+.art{display:block;position:relative;overflow:hidden;height:clamp(340px,50vh,760px)}
+article:first-child .art{border-radius:var(--r) 0 0 var(--r)}
+article:last-child .art{border-radius:0 var(--r) var(--r) 0}
+.art img{position:absolute;top:0;left:50%;width:32vw;height:100%;max-width:none;margin-left:-16vw;object-fit:cover;object-position:var(--at,50% 40%)}
+.text{width:19vw;padding:20px 12px 0 4px}
+h2{font-size:22px;font-weight:600;line-height:1.2;letter-spacing:-.015em}
+.text p{color:var(--soft);margin-top:4px;text-wrap:pretty}
+.get{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.get a{padding:9px 15px;border-radius:99px;background:var(--pill);font-size:15px;font-weight:500;line-height:1.4;text-decoration:none;white-space:nowrap;transition:background-color .3s,color .3s}
+.get a:hover{background:var(--ink);color:var(--bg)}
 
-			<!-- Start services Area -->
-			<section class="services-area section-gap" id="whatwedo">
-				<div class="container">
-		            <div class="row d-flex justify-content-center">
-		                <div class="menu-content  col-lg-7">
-		                    <div class="title text-center">
-		                        <h1 class="mb-10">Services, Products &amp; Communities</h1>
-		                        <p>At Dyxo, we love building products and communities. That means that we offer services to help you build your products, but we also run our own products and communities.</p>
-		                    </div>
-		                </div>
-		            </div>						
-					<div class="row">
-						<div class="col-lg-4 col-md-6">
-							<div class="single-services">
-								<!-- <span class="lnr lnr-pie-chart"></span> -->
-								<a href="https://selecteev.io" target="_blank">
-									<img src="img/home/selecteev.png" style="max-width:150px;max-height:40px" />
-									<h4>Selecteev</h4>
-								</a>
-								<p>
-									Projects selection platform used by multiple incubators and accelerators around the world
-								</p>
-								<p><a href="https://selecteev.io" target="_blank">https://selecteev.io</a></p>
-							</div>
-						</div>
-						<div class="col-lg-4 col-md-6">
-							<div class="single-services">
-								<a href="https://easystripeinvoices.io" target="_blank">
-								<span class="lnr lnr-laptop-phone"></span>
-								<h4>Easy Stripe Invoices</h4></a>
-								<p>
-									Startups always have to build a part of their invoicing system when plugging in to Stripe. ESI generates beautiful invoices automatically from Stripe.
-								</p>
-								<p><a href="https://easystripeinvoices.io" target="_blank">https://easystripeinvoices.com</a></p>
-							</div>
-						</div>
-						<div class="col-lg-4 col-md-6">
-							<div class="single-services">
-								<!-- <span class="lnr lnr-camera"></span> -->
-								<img src="https://cdn-images-1.medium.com/max/92/1*JSipXIzhHlgJQmMifc7Fig@2x.png" style="max-width:150px;max-height:40px" />
-								<a href="https://cto.pizza" target="_blank"><h4>CTO Pizza</h4></a>
-								<p>
-									A series of interviews of tech leaders from all team's sizes about their daily challenges. Watch out for the next event near you !
-								</p>
-								<p><a href="https://cto.pizza" target="_blank">https://cto.pizza</a></p>
-							</div>	
-						</div>
-						<div class="col-lg-5 offset-lg-1 col-md-6">
-							<div class="single-services">
-							<!-- 	<span class="lnr lnr-camera-video"></span> -->
-								<a href="https://youtube.com/3minutespourcomprendre" target="_blank">
-									<img src="img/home/3mpc.jpg" class="img-circle" style="max-width:150px;max-height:40px; border-radius: 50%;" />
-									<h4>3 minutes pour comprendre</h4>
-								</a>
-								<p>
-									Youtube channel that vulgarises new technologies and questions people ask themselves in general, in 3 minutes long videos.
-								</p>
-								<p><a href="https://youtube.com/3minutespourcomprendre" target="_blank">https://youtube.com/3minutespourcomprendre</a></p>
-							</div>
-						</div>
-						<div class="col-lg-5 col-md-6">
-							<div class="single-services">
-								<a href="alban.html">
-								<span class="lnr lnr-user"></span>
-								<h4>CTO as a Service</h4></a>
-								<p>
-									We help companies grow their tech team and product by managing developers and helping find the right full-time tech lead you need.
-								</p>
-								<p><a href="alban.html" target="_blank">Learn more</a></p>
-							</div>
-						</div>											
-					</div>
-				</div>	
-			</section>
-			<!-- End services Area -->	
+footer{display:flex;flex-wrap:wrap;gap:0 28px;padding:clamp(48px,8vh,96px) var(--gap) var(--gap)}
+footer a{padding-block:9px}
+footer span{margin-left:auto;padding-block:9px;color:var(--soft)}
 
-			<!-- Start fact Area -->
-		<!-- 	<section class="facts-area section-gap" id="facts-area">
-				<div class="container">				
-					<div class="row">
-						<div class="col-lg-3 col-md-6 single-fact">
-							<h1 class="counter">2536</h1>
-							<p>Projects Completed</p>
-						</div>
-						<div class="col-lg-3 col-md-6 single-fact">
-							<h1 class="counter">6784</h1>
-							<p>Happy Clients</p>
-						</div>
-						<div class="col-lg-3 col-md-6 single-fact">
-							<h1 class="counter">2239</h1>
-							<p>Cups of Coffee</p>
-						</div>	
-						<div class="col-lg-3 col-md-6 single-fact">
-							<h1 class="counter">435</h1>
-							<p>Real Professionals</p>
-						</div>												
-					</div>
-				</div>	
-			</section> -->
-			<!-- end fact Area -->	
+@media(hover:hover) and (min-width:861px){article:hover{flex-grow:1.5}}
+@media(min-width:861px){article:focus-within{flex-grow:1.5}}
+@media(max-width:1180px){.get a{padding-inline:12px;font-size:14px}}
+@media(max-width:860px){
+  header{display:block}
+  .bio{margin-top:22px}
+  main{margin:0;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-inline:var(--gap);scroll-padding-inline:var(--gap);scrollbar-width:none}
+  main::-webkit-scrollbar{display:none}
+  article{flex:0 0 min(76vw,340px);scroll-snap-align:start}
+  article .art,article:first-child .art,article:last-child .art{height:auto;aspect-ratio:4/5;border-radius:24px}
+  .art img{left:0;width:100%;margin:0}
+  .text{width:auto}
+  .get a{padding:11px 16px;font-size:15px}
+}
 
-			<!-- Start testimonial Area -->
-		    <!-- <section class="testimonial-area section-gap">
-		        <div class="container">
-		            <div class="row d-flex justify-content-center">
-		                <div class="menu-content pb-70 col-lg-8">
-		                    <div class="title text-center">
-		                        <h1 class="mb-10">Client’s Feedback About Me</h1>
-		                        <p>The best people to talk about me are not me.</p>
-		                    </div>
-		                </div>
-		            </div>
-		            <div class="row">
-		                <div class="active-testimonial">
-		                    <div class="single-testimonial item d-flex flex-row">
-		                        <div class="thumb">
-		                            <img  style="width:50px;max-height:50px; border-radius: 50%;" src="data:image/jpeg;base64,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" alt="">
-		                        </div>
-		                        <div class="desc">
-		                            <p>
-		                                Quote here		     
-		                            </p>
-		                            <h4>Marie Vorgan Le Barzic</h4>
-		                            <p>CEO at NUMA</p>
-		                        </div>
-		                    </div>
-		                    <div class="single-testimonial item d-flex flex-row">
-		                        <div class="thumb">
-		                            <img class="img-fluid" src="img/elements/user2.png" alt="">
-		                        </div>
-		                        <div class="desc">
-		                            <p>
-		                                A purpose is the eternal condition for success. Every former smoker can tell you just how hard it is to stop smoking cigarettes. However.
-		                            </p>
-		                            <h4>Carolyn Craig</h4>
-		                            <p>CEO at Facebook</p>
-		                        </div>
-		                    </div>
-		                </div>
-		            </div>
-		        </div>
-		    </section> -->
-		    <!-- End testimonial Area -->
-			
-	
-			<!-- Start recent-blog Area -->
-			<!-- <section class="recent-blog-area section-gap">
-				<div class="container">
-					<div class="row justify-content-center">
-						<div class="col-md-8 pb-30 header-text">
-							<h1>Latest posts from our blog</h1>
-							<p>
-								You may be a skillful, effective employer but if you don’t trust your personnel and the opposite, then the chances of improving and expanding the business
-							</p>
-						</div>
-					</div>
-					<div class="row">	
-						<div class="single-recent-blog col-lg-4 col-md-4">
-							<div class="thumb">
-								<img class="f-img img-fluid mx-auto" src="img/b1.jpg" alt="">	
-							</div>
-							<div class="bottom d-flex justify-content-between align-items-center flex-wrap">
-								<div>
-									<img class="img-fluid" src="img/user.png" alt="">
-									<a href="#"><span>Mark Wiens</span></a>
-								</div>
-								<div class="meta">
-									13th Dec
-									<span class="lnr lnr-heart"></span> 15
-									<span class="lnr lnr-bubble"></span> 04
-								</div>
-							</div>							
-							<a href="#">
-								<h4>Break Through Self Doubt
-								And Fear</h4>
-							</a>
-							<p>
-								Dream interpretation has many forms; it can be done be done for the sake of fun, hobby or can be taken up as a serious career.
-							</p>
-						</div>
-						<div class="single-recent-blog col-lg-4 col-md-4">
-							<div class="thumb">
-								<img class="f-img img-fluid mx-auto" src="img/b2.jpg" alt="">	
-							</div>
-							<div class="bottom d-flex justify-content-between align-items-center flex-wrap">
-								<div>
-									<img class="img-fluid" src="img/user.png" alt="">
-									<a href="#"><span>Mark Wiens</span></a>
-								</div>
-								<div class="meta">
-									13th Dec
-									<span class="lnr lnr-heart"></span> 15
-									<span class="lnr lnr-bubble"></span> 04
-								</div>
-							</div>							
-							<a href="#">
-								<h4>Portable Fashion for
-								young women</h4>
-							</a>
-							<p>
-								You may be a skillful, effective employer but if you don’t trust your personnel and the opposite, then the chances of improving.
-							</p>
-						</div>
-						<div class="single-recent-blog col-lg-4 col-md-4">
-							<div class="thumb">
-								<img class="f-img img-fluid mx-auto" src="img/b3.jpg" alt="">	
-							</div>
-							<div class="bottom d-flex justify-content-between align-items-center flex-wrap">
-								<div>
-									<img class="img-fluid" src="img/user.png" alt="">
-									<a href="#"><span>Mark Wiens</span></a>
-								</div>
-								<div class="meta">
-									13th Dec
-									<span class="lnr lnr-heart"></span> 15
-									<span class="lnr lnr-bubble"></span> 04
-								</div>
-							</div>							
-							<a href="#">
-								<h4>Do Dreams Serve As
-								A Premonition</h4>
-							</a>
-							<p>
-								So many of us are demotivated to achieve anything. Such people are not enthusiastic about anything. They don’t want to work involved.
-							</p>
-						</div>												
-											
-												
-					</div>
-				</div>	
-			</section> -->
-			<!-- end recent-blog Area -->		
+@media(prefers-reduced-motion:no-preference){
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}}
+  @keyframes settle{from{transform:scale(1.12)}}
+  h1,.bio,main,footer{animation:rise 1s var(--ease,cubic-bezier(.22,.8,.24,1)) backwards}
+  .bio{animation-delay:.08s}main{animation-delay:.16s}footer{animation-delay:.3s}
+  .art img{animation:settle 1.8s cubic-bezier(.22,.8,.24,1) backwards .16s}
+}
+@media(prefers-reduced-motion:reduce){article,.get a{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Alban Dumouilla</h1>
+  <div class="bio">
+    <p>I’m a developer and founder in Paris. I work at <a href="https://www.wonderful.ai/">Wonderful</a>, which brings AI to large companies. I also make games: four are out, all set in the same small, badly defended kingdom.</p>
+    <p>I started out as a developer in the US and came back to France in 2015. Since then I’ve founded Selecteev, which helps incubators and accelerators choose who gets in.</p>
+  </div>
+</header>
 
-		    <!-- Start brands Area -->
-		    <!-- <section class="brands-area">
-		        <div class="container">
-		            <div class="brand-wrap">
-		                <div class="row align-items-center active-brand-carusel justify-content-start no-gutters">
-		                    <div class="col single-brand">
-		                        <a href="#"><img class="mx-auto" src="img/l1.png" alt=""></a>
-		                    </div>
-		                    <div class="col single-brand">
-		                        <a href="#"><img class="mx-auto" src="img/l2.png" alt=""></a>
-		                    </div>
-		                    <div class="col single-brand">
-		                        <a href="#"><img class="mx-auto" src="img/l3.png" alt=""></a>
-		                    </div>
-		                    <div class="col single-brand">
-		                        <a href="#"><img class="mx-auto" src="img/l4.png" alt=""></a>
-		                    </div>
-		                    <div class="col single-brand">
-		                        <a href="#"><img class="mx-auto" src="img/l5.png" alt=""></a>
-		                    </div>
-		                </div>
-		            </div>
-		        </div>
-		    </section> -->
-		    <!-- End brands Area -->			
+<main>
+  <article>
+    <a class="art" href="https://castlehavoc.com/siege" style="--at:50% 12%"><img src="/home/siege.webp" width="720" height="1080" alt="A red army and a dragon storm a stone castle"></a>
+    <div class="text"><h2>Castle Havoc</h2><p>Storm a rival’s castle while defending your own.</p>
+    <div class="get"><a href="https://apps.apple.com/app/id6830670784" aria-label="Castle Havoc on the App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.castlehavoc.game" aria-label="Castle Havoc on Google Play">Google Play</a></div></div>
+  </article>
+  <article>
+    <a class="art" href="https://castlehavoc.com/horde" style="--at:50% 30%"><img src="/home/horde.webp" width="720" height="1080" alt="An archer on a rampart faces columns of soldiers"></a>
+    <div class="text"><h2>Horde</h2><p>One archer on the wall, ten thousand men below.</p>
+    <div class="get"><a href="https://apps.apple.com/app/id6839659087" aria-label="Horde on the App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.castlehavoc.horde" aria-label="Horde on Google Play">Google Play</a></div></div>
+  </article>
+  <article>
+    <a class="art" href="https://castlehavoc.com/rush" style="--at:50% 70%"><img src="/home/rush.webp" width="720" height="1080" alt="A plumed soldier runs down a road towards a castle"></a>
+    <div class="text"><h2>Rush</h2><p>Run at the castle, climb it, then run at the next.</p>
+    <div class="get"><a href="https://apps.apple.com/app/id6847510481" aria-label="Rush on the App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.castlehavoc.rush" aria-label="Rush on Google Play">Google Play</a></div></div>
+  </article>
+  <article>
+    <a class="art" href="https://castlehavoc.com/cauldron" style="--at:50% 45%"><img src="/home/cauldron.webp" width="720" height="1080" alt="Molten steel pours down gutters on a castle wall"></a>
+    <div class="text"><h2>Cauldron</h2><p>Aim the gutters, then pour the molten steel.</p>
+    <div class="get"><a href="https://apps.apple.com/app/id6847510849" aria-label="Cauldron on the App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.castlehavoc.cauldron" aria-label="Cauldron on Google Play">Google Play</a></div></div>
+  </article>
+</main>
 
-            <!-- start footer Area -->
-            <footer class="footer-area section-gap">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-lg-5 col-md-6 col-sm-6">
-                            <div class="single-footer-widget">
-                                <h4>About DYXO</h4>
-                                <p>
-                                    I'm available for new projects or help you recruit your future CTO and build your development team.
-                                </p>
-                                <p class="footer-text"><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="fa fa-heart-o" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
-                            </div>
-                        </div>
-                      <!--   <div class="col-lg-5 col-md-6 col-sm-6">
-                            <div class="single-footer-widget">
-                                <h4>Newsletter</h4>
-                                <p>Stay updated with our latest trends</p>
-								<div class="" id="mc_embed_signup">
-									 <form target="_blank" action="https://spondonit.us12.list-manage.com/subscribe/post?u=1462626880ade1ac87bd9c93a&amp;id=92a4423d01" method="get">
-									  <div class="input-group">
-									    <input type="text" class="form-control" name="EMAIL" placeholder="Enter Email Address" onfocus="this.placeholder = ''" onblur="this.placeholder = 'Enter Email Address '" required="" type="email">
-									    <div class="input-group-btn">
-									      <button class="btn btn-default" type="submit">
-									        <span class="lnr lnr-arrow-right"></span>
-									      </button>    
-									    </div>
-									    	<div class="info"></div>  
-									  </div>
-									</form> 
-								</div>
-                            </div>
-                        </div>
-                        <div class="col-lg-2 col-md-6 col-sm-6 social-widget">
-                            <div class="single-footer-widget">
-                                <h4>Follow Me</h4>
-                                <p>Let us be social</p>
-                                <div class="footer-social d-flex align-items-center">
-                                    <a href="#"><i class="fa fa-facebook"></i></a>
-                                    <a href="#"><i class="fa fa-twitter"></i></a>
-                                    <a href="#"><i class="fa fa-dribbble"></i></a>
-                                    <a href="#"><i class="fa fa-behance"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div> -->
-                </div>
-            </footer>
-            <!-- End footer Area -->		
-
-			<script src="js/vendor/jquery-2.2.4.min.js"></script>
-			<script src="js/popper.min.js"></script>
-			<script src="js/vendor/bootstrap.min.js"></script>			
-			<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBhOdIF3Y9382fqJYt5I_sswSrEw5eihAA"></script>			
-  			<script src="js/easing.min.js"></script>			
-			<script src="js/hoverIntent.js"></script>
-			<script src="js/superfish.min.js"></script>	
-			<script src="js/jquery.ajaxchimp.min.js"></script>
-			<script src="js/jquery.magnific-popup.min.js"></script>	
-    		<script src="js/jquery.tabs.min.js"></script>						
-			<script src="js/jquery.nice-select.min.js"></script>	
-            <script src="js/isotope.pkgd.min.js"></script>			
-			<script src="js/waypoints.min.js"></script>
-			<script src="js/jquery.counterup.min.js"></script>
-			<script src="js/simple-skillbar.js"></script>							
-			<script src="js/owl.carousel.min.js"></script>							
-			<script src="js/mail-script.js"></script>	
-			<script src="js/main.js"></script>	
-		</body>
-	</html>
+<footer>
+  <a href="https://www.linkedin.com/in/albandumouilla/">LinkedIn</a>
+  <a href="https://castlehavoc.com">castlehavoc.com</a>
+  <span>Dyxo, Paris</span>
+</footer>
+</body>
+</html>
